@@ -1,0 +1,24 @@
+<div class="abacus-container">
+    @for (rod of abacus;track rod.rod){
+<div class="rod" >
+    <h3>{{ rod.rod | titlecase }}</h3>
+    <button mat-raised-button color="primary" (click)="toogleTop(rod)">
+      Top Bead (5): {{ rod.top ? 'ON' : 'OFF' }}
+    </button>
+ <div class="bottom-controls">
+      <button mat-mini-fab color="accent" (click)="decreaseBottom(rod)">-</button>
+      <span>{{ rod.bottom }}</span>
+      <button mat-mini-fab color="accent" (click)="increaseBottom(rod)">+</button>
+    </div>
+    </div>
+    }
+    
+</div>
+
+<div class="value-box">
+  <h2>Current Value: {{ getValue() }}</h2>
+</div>
+
+<div class="reset-btn">
+  <button mat-stroked-button color="warn" (click)="resetAbacus()">Reset</button>
+</div>

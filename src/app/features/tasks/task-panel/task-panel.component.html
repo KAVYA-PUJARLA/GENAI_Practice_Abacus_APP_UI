@@ -1,0 +1,38 @@
+@if(currentTask){
+<div class="task-wrapper">
+<mat-card>
+    <mat-card-header>
+        <mat-card-title>
+            Virtual Abacus Practice
+        </mat-card-title>
+        <mat-card-subtitle>
+Level:{{level}} | Score:{{score}}
+        </mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+        <h2>{{currentTask.question}}</h2>
+        <app-abacus-board (valueChanged)="onValueChanged($event)"></app-abacus-board>
+        <div class="actions">
+            <button class="primary" mat-raised-button (click)="submitAnswer()">Submit</button>
+            <button class="accent" mat-stroked-button (click)="nextTask()">Next</button>
+        </div>
+        @if(feedback){
+ <div class="feedback">
+            Feedback:{{feedback}}
+        </div>
+        }
+       
+        @if(loadingAI){
+<div class="loading" >
+           AI is explaning...... 
+        </div>
+        }
+        @if(currentTask.hint){
+            <div class="hint">
+                <strong>Hint:</strong>{{currentTask.hint}}
+            </div>
+        }
+    </mat-card-content>
+</mat-card>
+</div>
+}

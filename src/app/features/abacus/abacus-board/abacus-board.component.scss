@@ -1,0 +1,33 @@
+.abacus-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.rod {
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  width: 180px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.bottom-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.value-box {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.reset-btn {
+  text-align: center;
+  margin-top: 20px;
+}
